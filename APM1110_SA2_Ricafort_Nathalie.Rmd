@@ -1033,6 +1033,4 @@ https://www.r-project.org/
 Wickham, H. (2016). *ggplot2: Elegant graphics for data analysis*.
 Springer. https://ggplot2.tidyverse.org/
 
-
-cat("Standardized cutoff:", round(z_cutoff, 5), "\n")
 ```
